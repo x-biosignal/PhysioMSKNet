@@ -10,13 +10,13 @@ Source:
 [`inst/CITATION`](https://github.com/x-biosignal/PhysioMSKNet/blob/main/inst/CITATION)
 
 Matsui Y (2026). *PhysioMSKNet: Musculoskeletal Network Analysis for
-Physiological Data*. R package version 0.3.2,
+Physiological Data*. R package version 0.3.3,
 <https://github.com/x-biosignal/PhysioMSKNet>.
 
     @Manual{,
       title = {PhysioMSKNet: Musculoskeletal Network Analysis for Physiological Data},
       author = {Yusuke Matsui},
       year = {2026},
-      note = {R package version 0.3.2},
+      note = {R package version 0.3.3},
       url = {https://github.com/x-biosignal/PhysioMSKNet},
     }

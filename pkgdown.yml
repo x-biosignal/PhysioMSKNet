@@ -3,7 +3,7 @@ pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   PhysioMSKNet: PhysioMSKNet.html
-last_built: 2026-12-24T14:07Z
+last_built: 2026-12-24T15:08Z
 urls:
   reference: https://x-biosignal.github.io/PhysioMSKNet/reference
   article: https://x-biosignal.github.io/PhysioMSKNet/articles

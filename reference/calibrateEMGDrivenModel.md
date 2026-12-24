@@ -64,5 +64,5 @@ fit <- calibrateEMGDrivenModel(emg, norm_len = 1, norm_vel = 0,
                                moment_arm = 0.03, reference_moment = truth,
                                sr = sr)
 fit$rmse
-#> [1] 0.005507277
+#> [1] 0.005467694
 ```

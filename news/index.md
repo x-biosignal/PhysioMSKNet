@@ -1,5 +1,11 @@
 # Changelog
 
+## PhysioMSKNet 0.3.3
+
+- EMG calibration stays finite when the excitation curve is nearly
+  linear. This prevents a division by zero during numerical
+  optimisation.
+
 ## PhysioMSKNet 0.3.2
 
 - Numeric projection of sparse pattern matrices counts all shared

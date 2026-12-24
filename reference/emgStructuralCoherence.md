@@ -67,6 +67,7 @@ set.seed(1)
 emg <- matrix(abs(rnorm(300 * 4)), 300, 4)
 colnames(emg) <- c("Biceps Brachii", "Deltoid", "Trapezius", "Triceps Brachii")
 emgStructuralCoherence(emg, hg = hg, freq_band = c(20, 50))
+#> Warning: replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’
 #> $coherence_matrix
 #>                 Biceps Brachii   Deltoid Trapezius Triceps Brachii
 #> Biceps Brachii       1.0000000 0.7104451  1.410227        1.840081
