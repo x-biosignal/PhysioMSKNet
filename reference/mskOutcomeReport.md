@@ -45,7 +45,7 @@ milestones <- mskFunctionalMilestones(outcome)
 report <- mskOutcomeReport(outcome, milestones)
 print(report)
 #> === MSK Outcome Report ===
-#> Generated: 2026-10-03 13:27:04 
+#> Generated: 2026-12-24 14:07:43 
 #> Injured muscles: Biceps Brachii 
 #> Available analyses: outcome_prediction, milestones, confidence_intervals 
 #> 

@@ -1,6 +1,6 @@
 # Project to Bone-centric Graph
 
-Creates the bone-bone weighted adjacency matrix A = t(C) %\*% C where
+Creates the bone-bone weighted adjacency matrix A = C %\*% t(C) where
 A\[i,j\] counts the number of muscles shared between bones i and j. This
 is the one-mode projection onto the bone (vertex) space.
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## PhysioMSKNet 0.3.2
+
+- Numeric projection of sparse pattern matrices counts all shared
+  attachments. Degree vectors keep generated IDs even when the input has
+  no names.
+- EMG mapping reads channel labels from experiment metadata. A tie
+  between equally plausible muscles is reported and omitted, avoiding
+  arbitrary selection of the first identically named hand or foot
+  muscle.
+
 ## PhysioMSKNet 0.3.1
 
 ### Documentation

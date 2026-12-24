@@ -108,13 +108,6 @@ set.seed(3)
 eeg <- matrix(rnorm(300 * 3), 300, 3); colnames(eeg) <- c("C3", "Cz", "C4")
 result <- neuromechCorticomuscularCoupling(eeg, emg,
   sr_eeg = 1000, sr_emg = 1000, nperseg = 128, n_perm = 19)
-#> Registered S3 methods overwritten by 'PhysioExperiment':
-#>   method                     from      
-#>   format.PhysioBiomarker     PhysioCore
-#>   print.circular_summary     PhysioCore
-#>   print.waveform_icc         PhysioCore
-#>   print.waveform_reliability PhysioCore
-#>   print.fpca_result          PhysioCore
 result
 #> $cmc_matrix
 #>    Biceps Brachii   Deltoid Trapezius Triceps Brachii

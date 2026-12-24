@@ -14,7 +14,8 @@ emgToMSKMapping(pe, hg = NULL, method = c("exact", "fuzzy"), threshold = 0.8)
 - pe:
 
   A SummarizedExperiment-like object with channel names in
-  `colData(pe)$name` or `colnames(assay(pe))`.
+  `colData(pe)$name`, `colData(pe)$label` or `colnames(assay(pe))`.
+  Named matrices and character vectors are also accepted.
 
 - hg:
 
@@ -31,7 +32,8 @@ emgToMSKMapping(pe, hg = NULL, method = c("exact", "fuzzy"), threshold = 0.8)
 ## Value
 
 A data.frame with columns: channel_idx, channel_name, muscle_idx,
-muscle_name, match_quality.
+muscle_name, match_quality. A channel with multiple equally good matches
+is omitted with a warning. Use a unique muscle identifier to resolve it.
 
 ## Examples
 

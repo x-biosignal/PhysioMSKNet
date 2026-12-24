@@ -1,6 +1,6 @@
 # Project to Muscle-centric Graph
 
-Creates the muscle-muscle weighted adjacency matrix B = C %\*% t(C)
+Creates the muscle-muscle weighted adjacency matrix B = t(C) %\*% C
 where B\[i,j\] counts the number of bones shared between muscles i and
 j. This is the one-mode projection onto the muscle (hyperedge) space.
 
